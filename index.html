@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT-Tech Solutions | Katalog Produk & Login</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Menggunakan font modern dari Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigasi -->
+    <nav>
+        <div class="logo">IT-TECH<span>SOLUTIONS</span></div>
+        <div class="nav-links">
+            <a href="#">Beranda</a>
+            <a href="#katalog">Katalog</a>
+            <a href="#layanan">Layanan</a>
+            <a href="#login" class="btn-login">Login Member</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-overlay">
+            <h1>Upgrade Infrastruktur Digital Anda</h1>
+            <p>Penyedia perangkat keras IT dan solusi perangkat lunak berlisensi untuk skala bisnis kecil hingga enterprise.</p>
+            <div class="hero-btns">
+                <a href="#katalog" class="btn-primary">Lihat Produk</a>
+                <a href="#" class="btn-outline">Konsultasi Gratis</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Fitur & Katalog -->
+    <main class="container" id="katalog">
+        <div class="section-header">
+            <h2>Produk Unggulan Kami</h2>
+            <p>Hardware berkualitas dengan garansi resmi produsen</p>
+        </div>
+
+        <div class="product-grid">
+            <!-- Produk 1 -->
+            <article class="product-card">
+                <div class="product-badge">Populer</div>
+                <div class="product-img">
+                    <img src="https://images.unsplash.com/photo-1591405351990-4726e331f141?auto=format&fit=crop&w=500&q=80" alt="Processor">
+                </div>
+                <div class="product-content">
+                    <h3>High-Performance CPU</h3>
+                    <p class="category">Hardware</p>
+                    <p class="price">Rp 8.500.000</p>
+                    <button class="btn-add">Tambah Keranjang</button>
+                </div>
+            </article>
+
+            <!-- Produk 2 -->
+            <article class="product-card">
+                <div class="product-img">
+                    <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc51?auto=format&fit=crop&w=500&q=80" alt="Server">
+                </div>
+                <div class="product-content">
+                    <h3>Rackmount Server v4</h3>
+                    <p class="category">Infrastructure</p>
+                    <p class="price">Rp 32.000.000</p>
+                    <button class="btn-add">Tambah Keranjang</button>
+                </div>
+            </article>
+
+            <!-- Produk 3 -->
+            <article class="product-card">
+                <div class="product-img">
+                    <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=500&q=80" alt="Software">
+                </div>
+                <div class="product-content">
+                    <h3>Cyber Security Suite</h3>
+                    <p class="category">Software</p>
+                    <p class="price">Rp 4.200.000</p>
+                    <button class="btn-add">Tambah Keranjang</button>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- Section Login -->
+    <section class="login-wrapper" id="login">
+        <div class="login-card">
+            <div class="login-header">
+                <h2>Member Login</h2>
+                <p>Akses dashboard pesanan Anda</p>
+            </div>
+            <form>
+                <div class="form-group">
+                    <label for="email">Alamat Email</label>
+                    <input type="email" id="email" placeholder="nama@perusahaan.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="pass">Password</label>
+                    <input type="password" id="pass" placeholder="••••••••" required>
+                </div>
+                <button type="submit" class="btn-submit">Masuk ke Dashboard</button>
+                <p class="footer-text">Lupa password? <a href="#">Klik di sini</a></p>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-info">
+                <h3>IT-TECH SOLUTIONS</h3>
+                <p>Solusi teknologi terpercaya sejak 2010.</p>
+            </div>
+            <div class="footer-copy">
+                &copy; 2026 IT Company Inc. Seluruh Hak Cipta Dilindungi.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
