@@ -1,0 +1,14 @@
+# Dependency
+node_modules/
+
+# Environment
+.env
+
+# Log
+npm-debug.log*
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db

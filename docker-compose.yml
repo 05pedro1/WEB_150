@@ -1,0 +1,38 @@
+version: "3.9"
+
+services:
+  traefik:
+    image: traefik:latest
+    command:
+      - --providers.docker=true
+      - --entrypoints.web.address=:80
+      - --api.dashboard=true
+      - --api.insecure=true
+    ports:
+      - "8081:80"
+      - "8082:8080"
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+    networks:
+      - web
+
+  app:
+    build: .
+    env_file: .env
+    ports:
+      - "3001:3000"
+    expose:
+      - "3000"
+    labels:
+      - traefik.enable=true
+      - traefik.http.routers.app.rule=Host(`${TRAEFIK_HOST}`)
+      - traefik.http.routers.app.entrypoints=${TRAEFIK_ENTRYPOINT}
+      - traefik.http.services.app.loadbalancer.server.port=3000
+    depends_on:
+      - traefik
+    networks:
+      - web
+
+networks:
+  web:
+    driver: bridge
